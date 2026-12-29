@@ -1,0 +1,1162 @@
+{
+  "version": 2,
+  "groups": [
+    {
+      "id": "vize",
+      "title": "Vize derlemesi",
+      "exam": "vize",
+      "note": "4–6. sayfalar. İlk üç sayfadaki sorular final derlemesinde de bulunur."
+    },
+    {
+      "id": "final",
+      "title": "Final derlemesi",
+      "exam": "final",
+      "note": "Sınav yılı belirtilmemiştir. Aynı görselde iki soru varsa etiketteki numarayı izleyin."
+    },
+    {
+      "id": "alistirma",
+      "title": "Özgün alıştırmalar",
+      "exam": "practice",
+      "note": "Ders kaynaklarından hazırlanan kavram soruları."
+    }
+  ],
+  "topics": [
+    {
+      "id": "alan",
+      "lesson": "alan",
+      "title": "Coulomb kuvveti ve elektrik alanı"
+    },
+    {
+      "id": "gauss",
+      "lesson": "gauss",
+      "title": "Akı ve Gauss yasası"
+    },
+    {
+      "id": "potansiyel",
+      "lesson": "potansiyel",
+      "title": "Potansiyel haritası ve enerji"
+    },
+    {
+      "id": "siga",
+      "lesson": "siga",
+      "title": "Kondansatörler ve dielektrikler"
+    },
+    {
+      "id": "devre",
+      "lesson": "devre",
+      "title": "Ohm, Kirchhoff ve RC devreleri"
+    },
+    {
+      "id": "manyetizma",
+      "lesson": "manyetizma",
+      "title": "Manyetik kuvvet ve alan kaynakları"
+    },
+    {
+      "id": "induksiyon",
+      "lesson": "induksiyon",
+      "title": "Faraday yasası ve Lenz yönü"
+    },
+    {
+      "id": "salinim",
+      "lesson": "salinim",
+      "title": "Bobin, rezonans ve elektromanyetik dalgalar"
+    },
+    {
+      "id": "optik",
+      "lesson": "optik",
+      "title": "Mercekler, girişim ve kırınım"
+    }
+  ],
+  "sources": {
+    "ders": "CSE 112 ders notları, föyler ve kitap bölümleri"
+  },
+  "papers": [
+    {
+      "id": "final-01",
+      "exam": "final",
+      "title": "Final · Görsel 01",
+      "file": "exams/archive/final-01.jpg"
+    },
+    {
+      "id": "final-02",
+      "exam": "final",
+      "title": "Final · Görsel 02",
+      "file": "exams/archive/final-02.jpg"
+    },
+    {
+      "id": "final-03",
+      "exam": "final",
+      "title": "Final · Görsel 03",
+      "file": "exams/archive/final-03.jpg"
+    },
+    {
+      "id": "final-04",
+      "exam": "final",
+      "title": "Final · Görsel 04",
+      "file": "exams/archive/final-04.jpg"
+    },
+    {
+      "id": "final-05",
+      "exam": "final",
+      "title": "Final · Görsel 05",
+      "file": "exams/archive/final-05.jpg"
+    },
+    {
+      "id": "final-06",
+      "exam": "final",
+      "title": "Final · Görsel 06",
+      "file": "exams/archive/final-06.jpg"
+    },
+    {
+      "id": "final-07",
+      "exam": "final",
+      "title": "Final · Görsel 07",
+      "file": "exams/archive/final-07.jpg"
+    },
+    {
+      "id": "final-08",
+      "exam": "final",
+      "title": "Final · Görsel 08",
+      "file": "exams/archive/final-08.jpg"
+    },
+    {
+      "id": "final-09",
+      "exam": "final",
+      "title": "Final · Görsel 09",
+      "file": "exams/archive/final-09.jpg"
+    },
+    {
+      "id": "final-10",
+      "exam": "final",
+      "title": "Final · Görsel 10",
+      "file": "exams/archive/final-10.jpg"
+    },
+    {
+      "id": "final-11",
+      "exam": "final",
+      "title": "Final · Görsel 11",
+      "file": "exams/archive/final-11.jpg"
+    },
+    {
+      "id": "final-12",
+      "exam": "final",
+      "title": "Final · Görsel 12",
+      "file": "exams/archive/final-12.jpg"
+    },
+    {
+      "id": "final-13",
+      "exam": "final",
+      "title": "Final · Görsel 13",
+      "file": "exams/archive/final-13.jpg"
+    },
+    {
+      "id": "final-14",
+      "exam": "final",
+      "title": "Final · Görsel 14",
+      "file": "exams/archive/final-14.jpg"
+    },
+    {
+      "id": "final-15",
+      "exam": "final",
+      "title": "Final · Görsel 15",
+      "file": "exams/archive/final-15.jpg"
+    },
+    {
+      "id": "final-16",
+      "exam": "final",
+      "title": "Final · Görsel 16",
+      "file": "exams/archive/final-16.jpg"
+    },
+    {
+      "id": "final-17",
+      "exam": "final",
+      "title": "Final · Görsel 17",
+      "file": "exams/archive/final-17.jpg"
+    },
+    {
+      "id": "final-18",
+      "exam": "final",
+      "title": "Final · Görsel 18",
+      "file": "exams/archive/final-18.jpg"
+    },
+    {
+      "id": "final-19",
+      "exam": "final",
+      "title": "Final · Görsel 19",
+      "file": "exams/archive/final-19.jpg"
+    },
+    {
+      "id": "final-20",
+      "exam": "final",
+      "title": "Final · Görsel 20",
+      "file": "exams/archive/final-20.jpg"
+    },
+    {
+      "id": "final-21",
+      "exam": "final",
+      "title": "Final · Görsel 21",
+      "file": "exams/archive/final-21.jpg"
+    },
+    {
+      "id": "final-22",
+      "exam": "final",
+      "title": "Final · Görsel 22",
+      "file": "exams/archive/final-22.jpg"
+    },
+    {
+      "id": "final-23",
+      "exam": "final",
+      "title": "Final · Görsel 23",
+      "file": "exams/archive/final-23.jpg"
+    },
+    {
+      "id": "final-24",
+      "exam": "final",
+      "title": "Final · Görsel 24",
+      "file": "exams/archive/final-24.jpg"
+    },
+    {
+      "id": "final-25",
+      "exam": "final",
+      "title": "Final · Görsel 25",
+      "file": "exams/archive/final-25.jpg"
+    },
+    {
+      "id": "final-26",
+      "exam": "final",
+      "title": "Final · Görsel 26",
+      "file": "exams/archive/final-26.jpg"
+    },
+    {
+      "id": "final-27",
+      "exam": "final",
+      "title": "Final · Görsel 27",
+      "file": "exams/archive/final-27.jpg"
+    },
+    {
+      "id": "final-28",
+      "exam": "final",
+      "title": "Final · Görsel 28",
+      "file": "exams/archive/final-28.jpg"
+    },
+    {
+      "id": "final-29",
+      "exam": "final",
+      "title": "Final · Görsel 29",
+      "file": "exams/archive/final-29.jpg"
+    },
+    {
+      "id": "final-30",
+      "exam": "final",
+      "title": "Final · Görsel 30",
+      "file": "exams/archive/final-30.jpg"
+    },
+    {
+      "id": "final-31",
+      "exam": "final",
+      "title": "Final · Görsel 31",
+      "file": "exams/archive/final-31.jpg"
+    },
+    {
+      "id": "final",
+      "exam": "final",
+      "title": "Final derlemesi",
+      "file": "exams/archive/final.pdf"
+    },
+    {
+      "id": "final-zip",
+      "exam": "final",
+      "title": "Final görselleri · ZIP",
+      "file": "exams/archive/final.zip"
+    },
+    {
+      "id": "vize-kitaplar",
+      "exam": "vize",
+      "title": "Vize derlemesi · Kitaplar klasöründeki aynı kopya",
+      "file": "exams/archive/vize-kitaplar.pdf"
+    },
+    {
+      "id": "vize",
+      "exam": "vize",
+      "title": "Vize derlemesi",
+      "file": "exams/archive/vize.pdf"
+    }
+  ],
+  "questions": [
+    {
+      "id": "final-2",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 2",
+      "number": "2",
+      "topics": [
+        "devre"
+      ],
+      "summary": "Direnç ağının eşdeğeri",
+      "image": "exams/crops/final-2.png",
+      "imageAlt": "Final · Soru 2 · Direnç ağının eşdeğeri",
+      "paper": "exams/archive/final.pdf#page=1",
+      "ref": "final.pdf · s. 1 · soru 2"
+    },
+    {
+      "id": "final-3",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 3",
+      "number": "3",
+      "topics": [
+        "devre"
+      ],
+      "summary": "Devrenin toplam gücü",
+      "image": "exams/crops/final-3.png",
+      "imageAlt": "Final · Soru 3 · Devrenin toplam gücü",
+      "paper": "exams/archive/final.pdf#page=1",
+      "ref": "final.pdf · s. 1 · soru 3"
+    },
+    {
+      "id": "final-4",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 4",
+      "number": "4",
+      "topics": [
+        "devre"
+      ],
+      "summary": "c ve b arasındaki dirençten geçen akım",
+      "image": "exams/crops/final-4.png",
+      "imageAlt": "Final · Soru 4 · c ve b arasındaki dirençten geçen akım",
+      "paper": "exams/archive/final.pdf#page=1",
+      "ref": "final.pdf · s. 1 · soru 4"
+    },
+    {
+      "id": "final-5",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 5",
+      "number": "5",
+      "topics": [
+        "devre"
+      ],
+      "summary": "Kararlı durumda 4 V pilin akımı",
+      "image": "exams/crops/final-5.png",
+      "imageAlt": "Final · Soru 5 · Kararlı durumda 4 V pilin akımı",
+      "paper": "exams/archive/final.pdf#page=1",
+      "ref": "final.pdf · s. 1 · soru 5"
+    },
+    {
+      "id": "final-6",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 6",
+      "number": "6",
+      "topics": [
+        "devre"
+      ],
+      "summary": "Anahtarlar kapandıktan uzun süre sonra yük",
+      "image": "exams/crops/final-6.png",
+      "imageAlt": "Final · Soru 6 · Anahtarlar kapandıktan uzun süre sonra yük",
+      "paper": "exams/archive/final.pdf#page=2",
+      "ref": "final.pdf · s. 2 · soru 6"
+    },
+    {
+      "id": "final-7",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 7",
+      "number": "7",
+      "topics": [
+        "devre"
+      ],
+      "summary": "İkinci anahtar açıkken zaman sabiti",
+      "image": "exams/crops/final-7.png",
+      "imageAlt": "Final · Soru 7 · İkinci anahtar açıkken zaman sabiti",
+      "paper": "exams/archive/final.pdf#page=2",
+      "ref": "final.pdf · s. 2 · soru 7"
+    },
+    {
+      "id": "final-8",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 8",
+      "number": "8",
+      "topics": [
+        "devre"
+      ],
+      "summary": "İkinci çevrenin denklemi",
+      "image": "exams/crops/final-8-9.png",
+      "imageAlt": "Final · Soru 8 · İkinci çevrenin denklemi",
+      "paper": "exams/archive/final.pdf#page=2",
+      "ref": "final.pdf · s. 2 · soru 8"
+    },
+    {
+      "id": "final-9",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 9",
+      "number": "9",
+      "topics": [
+        "devre"
+      ],
+      "summary": "Üç koldaki akımlar",
+      "image": "exams/crops/final-8-9.png",
+      "imageAlt": "Final · Soru 9 · Üç koldaki akımlar",
+      "paper": "exams/archive/final.pdf#page=2",
+      "ref": "final.pdf · s. 2 · soru 9"
+    },
+    {
+      "id": "final-10",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 10",
+      "number": "10",
+      "topics": [
+        "induksiyon"
+      ],
+      "summary": "Hareketli çubukların iki çevrede oluşturduğu akı değişim hızları",
+      "image": "exams/crops/final-10.png",
+      "imageAlt": "Final · Soru 10 · Hareketli çubukların iki çevrede oluşturduğu akı değişim hızları",
+      "paper": "exams/archive/final.pdf#page=3",
+      "ref": "final.pdf · s. 3 · soru 10"
+    },
+    {
+      "id": "final-11",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 11",
+      "number": "11",
+      "topics": [
+        "induksiyon"
+      ],
+      "summary": "Çubuklardaki indüksiyon akımlarının yönleri",
+      "image": "exams/crops/final-11.png",
+      "imageAlt": "Final · Soru 11 · Çubuklardaki indüksiyon akımlarının yönleri",
+      "paper": "exams/archive/final.pdf#page=3",
+      "ref": "final.pdf · s. 3 · soru 11"
+    },
+    {
+      "id": "final-12",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 12",
+      "number": "12",
+      "topics": [
+        "induksiyon"
+      ],
+      "summary": "Ortak dirençteki akımın yönü ve büyüklüğü",
+      "image": "exams/crops/final-12.png",
+      "imageAlt": "Final · Soru 12 · Ortak dirençteki akımın yönü ve büyüklüğü",
+      "paper": "exams/archive/final.pdf#page=3",
+      "ref": "final.pdf · s. 3 · soru 12"
+    },
+    {
+      "id": "final-13",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 13",
+      "number": "13",
+      "topics": [
+        "manyetizma",
+        "induksiyon"
+      ],
+      "summary": "Uzun telin dikdörtgen halkaya uyguladığı kuvvet ve indüksiyon",
+      "image": "exams/crops/final-13.png",
+      "imageAlt": "Final · Soru 13 · Uzun telin dikdörtgen halkaya uyguladığı kuvvet ve indüksiyon",
+      "paper": "exams/archive/final.pdf#page=3",
+      "ref": "final.pdf · s. 3 · soru 13"
+    },
+    {
+      "id": "final-14",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 14",
+      "number": "14",
+      "topics": [
+        "manyetizma"
+      ],
+      "summary": "Protonu doğrusal yörüngede tutan manyetik alan",
+      "image": "exams/crops/final-14-15.png",
+      "imageAlt": "Final · Soru 14 · Protonu doğrusal yörüngede tutan manyetik alan",
+      "paper": "exams/archive/final.pdf#page=4",
+      "ref": "final.pdf · s. 4 · soru 14"
+    },
+    {
+      "id": "final-15",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 15",
+      "number": "15",
+      "topics": [
+        "alan"
+      ],
+      "summary": "İki negatif yükün birbirine uyguladığı kuvvetler",
+      "image": "exams/crops/final-14-15.png",
+      "imageAlt": "Final · Soru 15 · İki negatif yükün birbirine uyguladığı kuvvetler",
+      "paper": "exams/archive/final.pdf#page=4",
+      "ref": "final.pdf · s. 4 · soru 15"
+    },
+    {
+      "id": "final-16",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 16",
+      "number": "16",
+      "topics": [
+        "manyetizma"
+      ],
+      "summary": "Manyetik alanda izlerden yük işaretini belirleme",
+      "image": "exams/crops/final-16-17.png",
+      "imageAlt": "Final · Soru 16 · Manyetik alanda izlerden yük işaretini belirleme",
+      "paper": "exams/archive/final.pdf#page=4",
+      "ref": "final.pdf · s. 4 · soru 16"
+    },
+    {
+      "id": "final-17",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 17",
+      "number": "17",
+      "topics": [
+        "potansiyel"
+      ],
+      "summary": "Alana ters ilerleyen elektronun potansiyeli ve enerjisi",
+      "image": "exams/crops/final-16-17.png",
+      "imageAlt": "Final · Soru 17 · Alana ters ilerleyen elektronun potansiyeli ve enerjisi",
+      "paper": "exams/archive/final.pdf#page=4",
+      "ref": "final.pdf · s. 4 · soru 17"
+    },
+    {
+      "id": "final-18",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 18",
+      "number": "18",
+      "topics": [
+        "induksiyon"
+      ],
+      "summary": "Düzgün alanda ötelenen halkada EMK",
+      "image": "exams/crops/final-18-19.png",
+      "imageAlt": "Final · Soru 18 · Düzgün alanda ötelenen halkada EMK",
+      "paper": "exams/archive/final.pdf#page=5",
+      "ref": "final.pdf · s. 5 · soru 18"
+    },
+    {
+      "id": "final-19",
+      "type": "open",
+      "group": "final",
+      "exam": "final",
+      "label": "Final · Soru 19",
+      "number": "19",
+      "topics": [
+        "devre"
+      ],
+      "summary": "Uzatılan telin direnci",
+      "image": "exams/crops/final-18-19.png",
+      "imageAlt": "Final · Soru 19 · Uzatılan telin direnci",
+      "paper": "exams/archive/final.pdf#page=5",
+      "ref": "final.pdf · s. 5 · soru 19"
+    },
+    {
+      "id": "vize-2",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 2",
+      "number": "2",
+      "topics": [
+        "gauss"
+      ],
+      "summary": "Metal kürenin boşluğundaki noktasal yük",
+      "image": "exams/crops/vize-2.jpg",
+      "imageAlt": "Vize · Soru 2 · Metal kürenin boşluğundaki noktasal yük",
+      "paper": "exams/archive/vize.pdf#page=4",
+      "ref": "vize.pdf · s. 4 · soru 2"
+    },
+    {
+      "id": "vize-3",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 3",
+      "number": "3",
+      "topics": [
+        "gauss"
+      ],
+      "summary": "Metal kürenin iç yüzey yükü",
+      "image": "exams/crops/vize-3-4.jpg",
+      "imageAlt": "Vize · Soru 3 · Metal kürenin iç yüzey yükü",
+      "paper": "exams/archive/vize.pdf#page=4",
+      "ref": "vize.pdf · s. 4 · soru 3",
+      "stem": "2. sorudaki küreyi kullan. İç yarıçap 20 cm, dış yarıçap 30 cm. Merkezden 15 cm uzakta alan içeriye, dış yüzeyin hemen dışında dışarıya yöneliyor. İki ölçümde de büyüklük 10 000 N/C."
+    },
+    {
+      "id": "vize-4",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 4",
+      "number": "4",
+      "topics": [
+        "gauss"
+      ],
+      "summary": "Metal kürenin dış yüzey yükü",
+      "image": "exams/crops/vize-3-4.jpg",
+      "imageAlt": "Vize · Soru 4 · Metal kürenin dış yüzey yükü",
+      "paper": "exams/archive/vize.pdf#page=4",
+      "ref": "vize.pdf · s. 4 · soru 4",
+      "stem": "2. sorudaki küreyi kullan. İç yarıçap 20 cm, dış yarıçap 30 cm. Merkezden 15 cm uzakta alan içeriye, dış yüzeyin hemen dışında dışarıya yöneliyor. İki ölçümde de büyüklük 10 000 N/C."
+    },
+    {
+      "id": "vize-5",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 5",
+      "number": "5",
+      "topics": [
+        "alan"
+      ],
+      "summary": "Kare merkezinde net elektrik alanı",
+      "image": "exams/crops/vize-5-6.jpg",
+      "imageAlt": "Vize · Soru 5 · Kare merkezinde net elektrik alanı",
+      "paper": "exams/archive/vize.pdf#page=4",
+      "ref": "vize.pdf · s. 4 · soru 5"
+    },
+    {
+      "id": "vize-6",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 6",
+      "number": "6",
+      "topics": [
+        "gauss"
+      ],
+      "summary": "Elektriksel ifadenin birimi",
+      "image": "exams/crops/vize-5-6.jpg",
+      "imageAlt": "Vize · Soru 6 · Elektriksel ifadenin birimi",
+      "paper": "exams/archive/vize.pdf#page=4",
+      "ref": "vize.pdf · s. 4 · soru 6"
+    },
+    {
+      "id": "vize-7",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 7",
+      "number": "7",
+      "topics": [
+        "devre"
+      ],
+      "summary": "Akım taşıyan telde elektrik alanı",
+      "image": "exams/crops/vize-7-8.jpg",
+      "imageAlt": "Vize · Soru 7 · Akım taşıyan telde elektrik alanı",
+      "paper": "exams/archive/vize.pdf#page=4",
+      "ref": "vize.pdf · s. 4 · soru 7"
+    },
+    {
+      "id": "vize-8",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 8",
+      "number": "8",
+      "topics": [
+        "siga"
+      ],
+      "summary": "İkinci kondansatörün gerilimi",
+      "image": "exams/crops/vize-7-8.jpg",
+      "imageAlt": "Vize · Soru 8 · İkinci kondansatörün gerilimi",
+      "paper": "exams/archive/vize.pdf#page=4",
+      "ref": "vize.pdf · s. 4 · soru 8"
+    },
+    {
+      "id": "vize-9",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 9",
+      "number": "9",
+      "topics": [
+        "siga"
+      ],
+      "summary": "Birinci kondansatörün yükü",
+      "image": "exams/crops/vize-9.jpg",
+      "imageAlt": "Vize · Soru 9 · Birinci kondansatörün yükü",
+      "paper": "exams/archive/vize.pdf#page=5",
+      "ref": "vize.pdf · s. 5 · soru 9"
+    },
+    {
+      "id": "vize-10",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 10",
+      "number": "10",
+      "topics": [
+        "siga"
+      ],
+      "summary": "Üç kondansatörün eşdeğer sığası",
+      "image": "exams/crops/vize-10-11.jpg",
+      "imageAlt": "Vize · Soru 10 · Üç kondansatörün eşdeğer sığası",
+      "paper": "exams/archive/vize.pdf#page=5",
+      "ref": "vize.pdf · s. 5 · soru 10"
+    },
+    {
+      "id": "vize-11",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 11",
+      "number": "11",
+      "topics": [
+        "devre"
+      ],
+      "summary": "Tel uçları arasındaki gerilim",
+      "image": "exams/crops/vize-10-11.jpg",
+      "imageAlt": "Vize · Soru 11 · Tel uçları arasındaki gerilim",
+      "paper": "exams/archive/vize.pdf#page=5",
+      "ref": "vize.pdf · s. 5 · soru 11"
+    },
+    {
+      "id": "vize-12",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 12",
+      "number": "12",
+      "topics": [
+        "devre"
+      ],
+      "summary": "Ampulden saniyede geçen elektron sayısı",
+      "image": "exams/crops/vize-12-13.jpg",
+      "imageAlt": "Vize · Soru 12 · Ampulden saniyede geçen elektron sayısı",
+      "paper": "exams/archive/vize.pdf#page=5",
+      "ref": "vize.pdf · s. 5 · soru 12"
+    },
+    {
+      "id": "vize-13",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 13",
+      "number": "13",
+      "topics": [
+        "siga"
+      ],
+      "summary": "Yalıtılmış kondansatörde aralık ve dielektrik etkisi",
+      "image": "exams/crops/vize-12-13.jpg",
+      "imageAlt": "Vize · Soru 13 · Yalıtılmış kondansatörde aralık ve dielektrik etkisi",
+      "paper": "exams/archive/vize.pdf#page=5",
+      "ref": "vize.pdf · s. 5 · soru 13"
+    },
+    {
+      "id": "vize-14",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 14",
+      "number": "14",
+      "topics": [
+        "potansiyel"
+      ],
+      "summary": "Dört yükün toplam potansiyel enerjisi",
+      "image": "exams/crops/vize-14.jpg",
+      "imageAlt": "Vize · Soru 14 · Dört yükün toplam potansiyel enerjisi",
+      "paper": "exams/archive/vize.pdf#page=5",
+      "ref": "vize.pdf · s. 5 · soru 14"
+    },
+    {
+      "id": "vize-15",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 15",
+      "number": "15",
+      "topics": [
+        "gauss",
+        "potansiyel"
+      ],
+      "summary": "Düzgün yüklü yalıtkan kürenin alanı ve potansiyel grafiği",
+      "image": "exams/crops/vize-15.jpg",
+      "imageAlt": "Vize · Soru 15 · Düzgün yüklü yalıtkan kürenin alanı ve potansiyel grafiği",
+      "paper": "exams/archive/vize.pdf#page=6",
+      "ref": "vize.pdf · s. 6 · soru 15",
+      "stem": "A uniformly charged insulating sphere has total charge of Q and radius of R.\na) Find Electric field inside and Outside of the sphere using Gauss Law.\nb) Find Electric potential inside and Outside of the sphere.\nc) Draw the graph of potential showing all the important values.",
+      "lang": "en",
+      "points": 32
+    },
+    {
+      "id": "vize-16",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 16",
+      "number": "16",
+      "topics": [
+        "alan"
+      ],
+      "summary": "Elektrik alan çizgilerinin özellikleri",
+      "image": "exams/crops/vize-16.jpg",
+      "imageAlt": "Vize · Soru 16 · Elektrik alan çizgilerinin özellikleri",
+      "paper": "exams/archive/vize.pdf#page=6",
+      "ref": "vize.pdf · s. 6 · soru 16"
+    },
+    {
+      "id": "vize-17",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 17",
+      "number": "17",
+      "topics": [
+        "potansiyel"
+      ],
+      "summary": "Karenin merkezindeki potansiyel",
+      "image": "exams/crops/vize-17-18.jpg",
+      "imageAlt": "Vize · Soru 17 · Karenin merkezindeki potansiyel",
+      "paper": "exams/archive/vize.pdf#page=6",
+      "ref": "vize.pdf · s. 6 · soru 17"
+    },
+    {
+      "id": "vize-18",
+      "type": "open",
+      "group": "vize",
+      "exam": "vize",
+      "label": "Vize · Soru 18",
+      "number": "18",
+      "topics": [
+        "devre"
+      ],
+      "summary": "İletken telin direnci",
+      "image": "exams/crops/vize-17-18.jpg",
+      "imageAlt": "Vize · Soru 18 · İletken telin direnci",
+      "paper": "exams/archive/vize.pdf#page=6",
+      "ref": "vize.pdf · s. 6 · soru 18"
+    },
+    {
+      "id": "alistirma-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "alan"
+      ],
+      "lang": "tr",
+      "stem": "+4 nC ve +1 nC yükler 3 cm aralıklı. Aralarında alanın sıfır olduğu nokta +4 nC yükten kaç cm uzaktadır?",
+      "options": [
+        "1",
+        "1,5",
+        "2"
+      ],
+      "answer": 2,
+      "why": "Alanlar zıt yönlüdür. Büyük yükün uzaklığı küçük yükünkünün iki katı olmalıdır.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "alan"
+      ],
+      "lang": "tr",
+      "stem": "5 N/C büyüklüğünde düzgün alanda −2 µC yükün kuvvet büyüklüğü nedir?",
+      "options": [
+        "10 µN",
+        "2,5 µN",
+        "10 N"
+      ],
+      "answer": 0,
+      "why": "Yükün mutlak değeriyle alanı çarp. Mikro çarpanı kuvvette kalır.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-3",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "gauss"
+      ],
+      "lang": "tr",
+      "stem": "Merkezinde tek bir nokta yük bulunan küresel Gauss yüzeyinin yarıçapı iki katına çıkıyor. Net akı nasıl değişir?",
+      "options": [
+        "Dört katına çıkar",
+        "Sabit kalır",
+        "Yarıya iner"
+      ],
+      "answer": 1,
+      "why": "İç yük değişmez. Alanın azalmasını yüzey alanı artışı dengeler.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-4",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "gauss"
+      ],
+      "lang": "tr",
+      "stem": "Düzgün hacim yüklü yalıtkan kürede merkezden yüzeye doğru ilerlerken alan büyüklüğü nasıl değişir?",
+      "options": [
+        "Sabit kalır",
+        "Uzaklıkla doğrusal artar",
+        "Uzaklığın karesiyle azalır"
+      ],
+      "answer": 1,
+      "why": "İç yük yarıçapın küpüyle, yüzey alanı karesiyle artar.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-5",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "potansiyel"
+      ],
+      "lang": "tr",
+      "stem": "Noktasal yükün potansiyel haritasında (6,8) noktasındaki değer (3,4) değerinin kaç katıdır? Kaynak orijinde, referans sonsuzdadır.",
+      "options": [
+        "2",
+        "0,25",
+        "0,5"
+      ],
+      "answer": 2,
+      "why": "Uzaklık iki katına çıkar. Potansiyel uzaklığın tersiyle ölçeklenir.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-6",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "potansiyel"
+      ],
+      "lang": "tr",
+      "stem": "+2 C yükün 7 V’tan 4 V’a taşınmasında elektrik alanı ne kadar iş yapar?",
+      "options": [
+        "6 J",
+        "−6 J",
+        "22 J"
+      ],
+      "answer": 0,
+      "why": "Alanın işi potansiyel enerji değişiminin ters işaretlisidir. 2 × (7 − 4) = 6 J.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-7",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "siga"
+      ],
+      "lang": "tr",
+      "stem": "Pil bağlıyken plakalar arasını bağıl geçirgenliği 3 olan bir dielektrik dolduruyor. Enerji nasıl değişir?",
+      "options": [
+        "Üçte bire iner",
+        "Değişmez",
+        "Üç katına çıkar"
+      ],
+      "answer": 2,
+      "why": "Sabit gerilimde enerji sığayla orantılıdır.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-8",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "siga"
+      ],
+      "lang": "tr",
+      "stem": "6 µF ve 3 µF seri kondansatörler 9 V kaynağa bağlıdır. 3 µF üzerindeki gerilim nedir?",
+      "options": [
+        "3 V",
+        "6 V",
+        "9 V"
+      ],
+      "answer": 1,
+      "why": "Eşdeğer sığa 2 µF, ortak yük 18 µC olur. 18/3 = 6 V.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-9",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "devre"
+      ],
+      "lang": "tr",
+      "stem": "12 V kaynağa paralel bağlı 6 Ω ve 3 Ω dirençlerin toplam akımı nedir?",
+      "options": [
+        "6 A",
+        "4 A",
+        "2 A"
+      ],
+      "answer": 0,
+      "why": "Kollar 2 A ve 4 A çeker. Kaynak iki kolu birlikte besler.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-10",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "devre"
+      ],
+      "lang": "tr",
+      "stem": "Aynı malzemeden yapılmış telin uzunluğu ve yarıçapı iki katına çıkarsa direnç ne olur?",
+      "options": [
+        "İki katına çıkar",
+        "Sabit kalır",
+        "Yarıya iner"
+      ],
+      "answer": 2,
+      "why": "Kesit dört katına çıkarken uzunluk iki katına çıkar.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-11",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "manyetizma"
+      ],
+      "lang": "tr",
+      "stem": "Dik manyetik alanda aynı hız ve yük büyüklüğüyle hareket eden iki parçacıktan kütlesi üç kat olanın yörünge yarıçapı nasıldır?",
+      "options": [
+        "Üçte bir",
+        "Üç kat",
+        "Aynı"
+      ],
+      "answer": 1,
+      "why": "Yarıçap momentumla doğru orantılıdır.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-12",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "induksiyon"
+      ],
+      "lang": "tr",
+      "stem": "50 sarımlı bobinin her sarımında akı 0,5 saniyede 0,02 Wb artıyor. Ortalama EMK büyüklüğü nedir?",
+      "options": [
+        "2 V",
+        "1 V",
+        "0,04 V"
+      ],
+      "answer": 0,
+      "why": "Tek sarım 0,04 V üretir. 50 sarımda toplam 2 V olur.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-13",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "salinim"
+      ],
+      "lang": "tr",
+      "stem": "İdeal bobinden geçen akım üç katına çıkarsa depolanan enerji kaç katına çıkar?",
+      "options": [
+        "3",
+        "6",
+        "9"
+      ],
+      "answer": 2,
+      "why": "Manyetik enerji akımın karesiyle orantılıdır.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    },
+    {
+      "id": "alistirma-14",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "optik"
+      ],
+      "lang": "tr",
+      "stem": "Küçük açı yaklaşımında çift yarık deneyinde yalnız perde uzaklığı iki katına çıkarsa komşu aydınlık saçak aralığı nasıl değişir?",
+      "options": [
+        "Yarıya iner",
+        "İki katına çıkar",
+        "Değişmez"
+      ],
+      "answer": 1,
+      "why": "Saçak aralığı dalga boyu ile perde uzaklığının çarpımının yarıklar arası mesafeye bölümüdür.",
+      "ref": "Alıştırma · CSE 112 slaytları",
+      "sources": [
+        "ders"
+      ]
+    }
+  ]
+}

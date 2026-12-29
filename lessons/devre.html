@@ -1,0 +1,59 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> · <a href="../resources/slides/current-resistance-and-ohms-law.pdf">Ders slaytı</a> · <a href="../resources/books/chapters/direct-current-circuits.pdf">Kitap bölümü</a> · <a href="../assignments/labs/lab04/foy.pdf">RC deney föyü</a>
+  <h1>Ohm, Kirchhoff ve RC devreleri</h1>
+  <p class="lead">Bir pilin uç gerilimi akım çekince neden düşer? Lab 02’deki ölçümleri bir doğruya yerleştir.</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="devre-1" data-min="4">
+    <h2>Grafiği oku</h2>
+    <div class="box box--intuition">
+      <strong class="box__label">Sezgi</strong>
+      <p>Pilden çıkan akımı yatay eksene, uç gerilimini düşeye yaz. $V=\mathcal E-Ir$ doğrusunun kesişimi elektromotor kuvveti (EMF), eğimi iç direncin negatifini verir. 0 A’da 9 V ve 2 A’da 8 V ölçersen $r=0{,}5\,\Omega$.</p>
+    </div>
+  </section>
+  <section class="lsec" id="devre-2" data-min="4">
+    <h2>Düğüm ve çevreyi izle</h2>
+    <div class="box box--rule">
+      <strong class="box__label">Kural</strong>
+      <p>Lab 03’teki gibi düğümde giren ve çıkan akımları eşitle. Kapalı çevrede gerilim değişimlerinin toplamı sıfırdır. Akım yönünde direnç geçişi $-IR$, pilin eksisinden artısına geçiş $+\mathcal E$ verir.</p>
+    </div>
+    <div class="quiz" id="devre-test-1">
+      <p class="quiz__q">Bir düğüme 3 A giriyor. İki çıkıştan biri 1 A ise diğeri kaç amperdir?</p>
+      <button class="quiz__opt" data-correct>2 A<span class="why">Yük birikmiyorsa toplam çıkış 3 A olmalı.</span></button>
+      <button class="quiz__opt">4 A<span class="why">Bu durumda çıkan akım gireni aşar.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="devre-3" data-min="4">
+    <h2>Şarj eğrisini ölç</h2>
+    <div class="box box--example">
+      <strong class="box__label">Örnek</strong>
+      <p>Lab 04’te direnç üzerinden şarj olan boş kondansatör için $V_C=V_s(1-e^{-t/(RC)})$. 10 kΩ ve 100 µF ile zaman sabiti (time constant) 1 s olur. İlk saniye sonunda 5 V kaynağın yaklaşık 3,16 V’unu ölçersin.</p>
+    </div>
+    <div id="devre-deney"></div>
+    <div class="box box--trap"><strong class="box__label">Dikkat</strong>Kararlı doğru akımda ideal kondansatör kolundan akım geçmez. Paralel direnç kollarında akım sürebilir.</div>
+    <div class="quiz" id="devre-test-2">
+      <p class="quiz__q">Seri RC devresinde yalnızca direnç iki katına çıkarsa zaman sabiti nasıl değişir?</p>
+      <button class="quiz__opt">Yarıya iner<span class="why">Direnç arttıkça şarj yavaşlar.</span></button>
+      <button class="quiz__opt" data-correct>İki katına çıkar<span class="why">$\tau=RC$ doğrudan dirençle orantılıdır.</span></button>
+    </div>
+    <div data-exam-ref="final-7"></div>
+  </section>
+</article>
+<script>
+(() => {
+  const frames = [0, 0.5, 1, 2, 3, 4, 5].map(x => ({
+    value: 5 * (1 - Math.exp(-x)),
+    caption: "t = " + x.toLocaleString("tr-TR") + " s"
+  }));
+  Lab.stepper(document.getElementById("devre-deney"), {
+    title: "5 V kaynağa bağlı kondansatör",
+    frames,
+    render(frame, index, stage) {
+      const bar = document.createElement("div");
+      bar.style.cssText = "height: 1rem; background: var(--accent); width: " + (100 * frame.value / 5) + "%";
+      stage.textContent = "Kondansatör gerilimi = " + frame.value.toLocaleString("tr-TR", { maximumFractionDigits: 2 }) + " V";
+      stage.append(bar);
+    }
+  });
+})();
+</script>

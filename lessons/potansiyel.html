@@ -1,0 +1,59 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> · <a href="../resources/slides/electric-potential.pdf">Ders slaytı</a> · <a href="../resources/books/chapters/electric-potential.pdf">Kitap bölümü</a> · <a href="../assignments/homework/homework.pdf">Izgara ödevi</a>
+  <h1>Potansiyel haritası ve enerji</h1>
+  <p class="lead">Ödevdeki ızgarada sağa üç ve yukarı dört adım git. Hangi eksen noktasıyla aynı potansiyeldesin?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="potansiyel-1" data-min="4">
+    <h2>Izgarayı metreye çevir</h2>
+    <div class="box box--intuition">
+      <strong class="box__label">Sezgi</strong>
+      <p>Hücre kenarı 0,1 m ise $r=0{,}1\sqrt{i^2+j^2}$ metre. Dolayısıyla (3,4) ve (5,0) kaynaktan 0,5 m uzaktadır. Bu noktalar aynı eşpotansiyel (equipotential) çember üzerindedir.</p>
+    </div>
+  </section>
+  <section class="lsec" id="potansiyel-2" data-min="4">
+    <h2>Skaler toplamı kur</h2>
+    <div class="box box--rule">
+      <strong class="box__label">Kural</strong>
+      <p>Sıfır referansı sonsuzdayken $V=\sum_i kQ_i/r_i$. İşaretleri koru. Potansiyel enerji değişimi $\Delta U=q\Delta V$ olduğundan aynı iki nokta arasında elektron ile protonun enerji değişimleri zıt işaretlidir.</p>
+    </div>
+    <div class="quiz" id="potansiyel-test-1">
+      <p class="quiz__q">Eşit ve zıt iki noktasal yüke eşit uzaklıkta toplam potansiyel nedir? Sonsuzda $V=0$.</p>
+      <button class="quiz__opt" data-correct>Sıfır<span class="why">İki skaler katkı birbirini götürür.</span></button>
+      <button class="quiz__opt">Daima pozitif<span class="why">Negatif kaynak negatif katkı verir.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="potansiyel-3" data-min="4">
+    <h2>Köşegeni karşılaştır</h2>
+    <div class="box box--example">
+      <strong class="box__label">Örnek</strong>
+      <p>Ödevdeki 3 nC örneğinde (5,0) için $V=54$ V. (5,5) noktasında uzaklık $\sqrt2$ katına çıkar ve potansiyel yaklaşık 38,2 V olur.</p>
+    </div>
+    <div id="potansiyel-deney"></div>
+    <div class="box box--trap"><strong class="box__label">Dikkat</strong>Kaynak hücresinde $r=0$ olur. Bu hücreyi maskele ve kalan 99 değeri hesapla. Sıfır yazmak haritada sahte bir minimum oluşturur.</div>
+    <div class="quiz" id="potansiyel-test-2">
+      <p class="quiz__q">Elektron 2 V’tan 5 V’a geçerse potansiyel enerjisi nasıl değişir?</p>
+      <button class="quiz__opt">3 eV artar<span class="why">Bu sonuç proton için geçerlidir.</span></button>
+      <button class="quiz__opt" data-correct>3 eV azalır<span class="why">Yük $-e$ olduğundan değişim $-3$ eV olur.</span></button>
+    </div>
+    <div data-exam-ref="vize-17"></div>
+  </section>
+</article>
+<script>
+(() => {
+  const frames = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(x => ({
+    value: 270 / x,
+    caption: "Hücre = " + x.toLocaleString("tr-TR") + " "
+  }));
+  Lab.stepper(document.getElementById("potansiyel-deney"), {
+    title: "Izgarada x ekseni boyunca",
+    frames,
+    render(frame, index, stage) {
+      const bar = document.createElement("div");
+      bar.style.cssText = "height: 1rem; background: var(--accent); width: " + (100 * frame.value / 270) + "%";
+      stage.textContent = "V = " + frame.value.toLocaleString("tr-TR", { maximumFractionDigits: 2 }) + " V";
+      stage.append(bar);
+    }
+  });
+})();
+</script>

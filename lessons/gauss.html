@@ -1,0 +1,40 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> · <a href="../resources/slides/coulomb-gauss-law.pdf">Ders slaytı</a> · <a href="../resources/books/chapters/gauss-law.pdf">Kitap bölümü</a>
+  <h1>Akı ve Gauss yasası</h1>
+  <p class="lead">Boş bir kutunun yanına yük getir. Kutunun içinden alan çizgileri geçerken net akı sıfır kalabilir mi?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="gauss-1" data-min="4">
+    <h2>Yüzeyin yönünü seç</h2>
+    <div class="box box--intuition">
+      <strong class="box__label">Sezgi</strong>
+      <p>Elektrik akısı (electric flux) için yüzeyin dış normaline bak. Düzgün alandaki düz bir yüzde $\Phi=EA\cos\theta$. Bir yüzden giren çizgiler negatif, çıkanlar pozitif katkı verir.</p>
+    </div>
+  </section>
+  <section class="lsec" id="gauss-2" data-min="4">
+    <h2>Kapalı yüzeyi sınırla</h2>
+    <div class="box box--rule">
+      <strong class="box__label">Kural</strong>
+      <p>$\oint\vec E\cdot d\vec A=Q_{\text{iç}}/\varepsilon_0$. Dışarıdaki yük kutunun bazı yüzlerindeki alanı değiştirir. İçeride yük yoksa toplam akı yine sıfırdır.</p>
+    </div>
+    <div class="quiz" id="gauss-test-1">
+      <p class="quiz__q">Kapalı kutuda yalnızca $+q$ ve $-q$ var. Net akı nedir?</p>
+      <button class="quiz__opt" data-correct>Sıfır<span class="why">Cebirsel yük toplamı sıfırdır.</span></button>
+      <button class="quiz__opt">$2q/\varepsilon_0$<span class="why">Yüklerin mutlak değerleri toplanmaz.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="gauss-3" data-min="4">
+    <h2>Kürenin içine gir</h2>
+    <div class="box box--example">
+      <strong class="box__label">Örnek</strong>
+      <p>Yarıçapı $R$ olan düzgün hacim yüklü yalıtkan kürede, $r=R/2$ için içerideki yük $Q/8$ olur. Gauss yüzeyinin alanı dış yüzeyin dörtte biri olduğundan alan yüzeydekinin yarısıdır.</p>
+    </div>
+    <div class="box box--trap"><strong class="box__label">Dikkat</strong>$E$ değerini integral dışına almak için simetri gerekir. Küre merkezinden kaymış bir yükte akı yasası geçerlidir ama alan yüzey boyunca değişir.</div>
+    <div class="quiz" id="gauss-test-2">
+      <p class="quiz__q">Elektrostatik dengede bir iletkenin metal kısmında alan nedir?</p>
+      <button class="quiz__opt">Yüzeydekiyle aynı<span class="why">Yüzeyin hemen dışında alan olabilir.</span></button>
+      <button class="quiz__opt" data-correct>Sıfır<span class="why">Alan kalsaydı serbest yükler hareket ederdi.</span></button>
+    </div>
+    <div data-exam-ref="vize-15"></div>
+  </section>
+</article>

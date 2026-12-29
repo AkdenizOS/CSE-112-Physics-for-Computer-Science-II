@@ -1,0 +1,40 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> · <a href="../resources/slides/magnetic-fields.pdf">Ders slaytı</a> · <a href="../resources/books/chapters/sources-of-magnetic-field.pdf">Kitap bölümü</a>
+  <h1>Manyetik kuvvet ve alan kaynakları</h1>
+  <p class="lead">Sağa giden bir proton sayfadan dışarı yönelen manyetik alana giriyor. İzinin ilk kıvrımı yukarı mı, aşağı mı?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="manyetizma-1" data-min="4">
+    <h2>Sağ el kuralını uygula</h2>
+    <div class="box box--intuition">
+      <strong class="box__label">Sezgi</strong>
+      <p>Manyetik kuvvet (magnetic force) $\vec F=q\vec v\times\vec B$. Sağ yönü $+x$, sayfadan dışarıyı $+z$ seç. $\hat x\times\hat z=-\hat y$ olduğundan proton aşağı sapar.</p>
+    </div>
+  </section>
+  <section class="lsec" id="manyetizma-2" data-min="4">
+    <h2>Yörüngeyi ölç</h2>
+    <div class="box box--rule">
+      <strong class="box__label">Kural</strong>
+      <p>Hız alana dikse $\lvert q\rvert vB=mv^2/r$ ve $r=mv/(\lvert q\rvert B)$. Aynı parçacığın hızı iki katına çıkarsa yarıçap da iki katına çıkar. Kuvvet hıza dik olduğundan sürat değişmez.</p>
+    </div>
+    <div class="quiz" id="manyetizma-test-1">
+      <p class="quiz__q">Hızı manyetik alana paralel olan yüke etkiyen manyetik kuvvet nedir?</p>
+      <button class="quiz__opt" data-correct>Sıfır<span class="why">Çapraz çarpım paralel vektörlerde sıfırdır.</span></button>
+      <button class="quiz__opt">$\lvert q\rvert vB$<span class="why">Bu değer dik giriş içindir.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="manyetizma-3" data-min="4">
+    <h2>Telin çevresini dolaş</h2>
+    <div class="box box--example">
+      <strong class="box__label">Örnek</strong>
+      <p>15 Mayıs dersindeki çok uzun düz tel için Ampère yasası $B(2\pi r)=\mu_0 I$ verir. 5 A taşıyan telden 1 cm uzakta alan yaklaşık 100 µT olur. Başparmağı akım yönüne uzatınca kıvrılan parmaklar alanı gösterir.</p>
+    </div>
+    <div class="box box--trap"><strong class="box__label">Dikkat</strong>Yarıçapı $R$ olan dolu telin içinde yalnızca çevrelediğin akımı kullan. Düzgün akım yoğunluğunda bu pay $r^2/R^2$ olur.</div>
+    <div class="quiz" id="manyetizma-test-2">
+      <p class="quiz__q">Uzun düz telin dışında uzaklığı iki katına çıkarırsan sabit akımın alanı nasıl değişir?</p>
+      <button class="quiz__opt">Dörtte bire iner<span class="why">Telin silindirik simetrisinde alan $1/r$ ile azalır.</span></button>
+      <button class="quiz__opt" data-correct>Yarıya iner<span class="why">Ampère çevresinin uzunluğu iki katına çıkar.</span></button>
+    </div>
+    <div data-exam-ref="final-14"></div>
+  </section>
+</article>

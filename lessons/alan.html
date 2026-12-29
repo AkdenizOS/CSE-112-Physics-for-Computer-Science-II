@@ -1,0 +1,59 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> · <a href="../resources/slides/coulomb-gauss-law.pdf">Ders slaytı</a> · <a href="../resources/books/chapters/electric-charge-and-field.pdf">Kitap bölümü</a>
+  <h1>Coulomb kuvveti ve elektrik alanı</h1>
+  <p class="lead">İki eşit pozitif yükün tam ortasına bir elektron bırakırsan ilk anda hangi yöne gider?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="alan-1" data-min="4">
+    <h2>Alan oklarını çiz</h2>
+    <div class="box box--intuition">
+      <strong class="box__label">Sezgi</strong>
+      <p>Elektrik alanı (electric field), pozitif birim test yüküne düşen kuvvettir. Her pozitif kaynak yükten dışarı bir ok çiz. Ortada oklar eşit uzunlukta ve ters yönlü olduğundan toplam sıfırdır.</p>
+    </div>
+  </section>
+  <section class="lsec" id="alan-2" data-min="4">
+    <h2>Kuvveti bul</h2>
+    <div class="box box--rule">
+      <strong class="box__label">Kural</strong>
+      <p>Noktasal kaynaktan $r$ uzakta $E=k\lvert Q\rvert/r^2$. Alanları bileşen bileşen topla, sonra $\vec F=q\vec E$ uygula. Negatif test yükü kuvvetin yönünü ters çevirir.</p>
+    </div>
+    <div class="quiz" id="alan-test-1">
+      <p class="quiz__q">Tek noktasal yükten uzaklık üç katına çıkarsa alan ne olur?</p>
+      <button class="quiz__opt">Üçte bire iner<span class="why">Alan uzaklığın karesiyle ters orantılıdır.</span></button>
+      <button class="quiz__opt" data-correct>Dokuzda bire iner<span class="why">Payda dokuz katına çıkar.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="alan-3" data-min="4">
+    <h2>Uzaklığı değiştir</h2>
+    <div class="box box--example">
+      <strong class="box__label">Örnek</strong>
+      <p>$k\approx9\times10^9$ SI birimleriyle alınırsa $+2$ nC yükten 3 cm uzakta alan $20\,000$ N/C olur. Uzaklık 6 cm olunca alan $5\,000$ N/C’ye iner.</p>
+    </div>
+    <div id="alan-deney"></div>
+    <div class="box box--trap"><strong class="box__label">Dikkat</strong>Yüklerden birinin işaretini değiştirirsen ortadaki iki ok da eksi yüke bakar. Eşit büyüklük tek başına iptal için yetmez.</div>
+    <div class="quiz" id="alan-test-2">
+      <p class="quiz__q">Sağa doğru elektrik alanında bir elektronun elektriksel kuvveti hangi yöndedir?</p>
+      <button class="quiz__opt" data-correct>Sola<span class="why">Elektronun yükü negatiftir.</span></button>
+      <button class="quiz__opt">Sağa<span class="why">Bu yön pozitif test yükü içindir.</span></button>
+    </div>
+    <div data-exam-ref="vize-5"></div>
+  </section>
+</article>
+<script>
+(() => {
+  const frames = [3, 4, 5, 6, 9, 12].map(x => ({
+    value: 180000 / x ** 2,
+    caption: "r = " + x.toLocaleString("tr-TR") + " cm"
+  }));
+  Lab.stepper(document.getElementById("alan-deney"), {
+    title: "Alan uzaklıkla nasıl azalır?",
+    frames,
+    render(frame, index, stage) {
+      const bar = document.createElement("div");
+      bar.style.cssText = "height: 1rem; background: var(--accent); width: " + (100 * frame.value / 20000) + "%";
+      stage.textContent = "E = " + frame.value.toLocaleString("tr-TR", { maximumFractionDigits: 2 }) + " N/C";
+      stage.append(bar);
+    }
+  });
+})();
+</script>

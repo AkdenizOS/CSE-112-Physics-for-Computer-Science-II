@@ -1,0 +1,228 @@
+{
+  "version": 2,
+  "code": "CSE 112",
+  "slug": "cse-112",
+  "repo": "CSE-112-Physics-for-Computer-Science-II",
+  "title": "Physics for Computer Science II",
+  "program": "cse",
+  "year": 1,
+  "lead": "Bir yükün potansiyel haritasını çıkar, devrelerde akımı izle ve değişen manyetik akıdan indüklenen gerilimi hesapla. Son bölümde dalgaları ve optiği incele.",
+  "start": {
+    "title": "İlk dersten başla",
+    "page": "?konu=alan"
+  },
+  "parts": [
+    {
+      "title": "Vize · Elektrostatik ve devreler",
+      "exam": "vize",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "alan",
+          "title": "Coulomb kuvveti ve elektrik alanı",
+          "file": "lessons/alan.html",
+          "min": 12,
+          "desc": "İki eşit pozitif yükün tam ortasına bir elektron bırakırsan ilk anda hangi yöne gider?"
+        },
+        {
+          "kind": "lesson",
+          "slug": "gauss",
+          "title": "Akı ve Gauss yasası",
+          "file": "lessons/gauss.html",
+          "min": 12,
+          "desc": "Boş bir kutunun yanına yük getir. Kutunun içinden alan çizgileri geçerken net akı sıfır kalabilir mi?"
+        },
+        {
+          "kind": "lesson",
+          "slug": "potansiyel",
+          "title": "Potansiyel haritası ve enerji",
+          "file": "lessons/potansiyel.html",
+          "min": 12,
+          "desc": "Ödevdeki ızgarada sağa üç ve yukarı dört adım git. Hangi eksen noktasıyla aynı potansiyeldesin?"
+        },
+        {
+          "kind": "lesson",
+          "slug": "siga",
+          "title": "Kondansatörler ve dielektrikler",
+          "file": "lessons/siga.html",
+          "min": 12,
+          "desc": "Yüklü bir kondansatörü pilden ayırıp plakalarını uzaklaştır. Enerji nereye gider?"
+        },
+        {
+          "kind": "lesson",
+          "slug": "devre",
+          "title": "Ohm, Kirchhoff ve RC devreleri",
+          "file": "lessons/devre.html",
+          "min": 12,
+          "desc": "Bir pilin uç gerilimi akım çekince neden düşer? Lab 02’deki ölçümleri bir doğruya yerleştir."
+        }
+      ]
+    },
+    {
+      "title": "Final · Manyetizma, dalgalar ve optik",
+      "exam": "final",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "manyetizma",
+          "title": "Manyetik kuvvet ve alan kaynakları",
+          "file": "lessons/manyetizma.html",
+          "min": 12,
+          "desc": "Sağa giden bir proton sayfadan dışarı yönelen manyetik alana giriyor. İzinin ilk kıvrımı yukarı mı, aşağı mı?"
+        },
+        {
+          "kind": "lesson",
+          "slug": "induksiyon",
+          "title": "Faraday yasası ve Lenz yönü",
+          "file": "lessons/induksiyon.html",
+          "min": 12,
+          "desc": "Bir halka düzgün manyetik alan içinde sağa kayıyor. Tamamı içerideyken ve sınırı geçerken voltmetre aynı değeri mi gösterir?"
+        },
+        {
+          "kind": "lesson",
+          "slug": "salinim",
+          "title": "Bobin, rezonans ve elektromanyetik dalgalar",
+          "file": "lessons/salinim.html",
+          "min": 12,
+          "desc": "Yüklü kondansatörü ideal bir bobine bağla. Plakalar ilk kez boşaldığında devrenin enerjisi nerede?"
+        },
+        {
+          "kind": "lesson",
+          "slug": "optik",
+          "title": "Mercekler, girişim ve kırınım",
+          "file": "lessons/optik.html",
+          "min": 12,
+          "desc": "Bir merceğin önünde duran cismi odak uzaklığının iki katına koy. Görüntüyü bir ekrana düşürebilir misin?"
+        }
+      ]
+    },
+    {
+      "title": "Tekrar ve kaynaklar",
+      "items": [
+        {
+          "kind": "questions",
+          "title": "Soru bankası ve sınav arşivi"
+        },
+        {
+          "kind": "note",
+          "title": "Video konu dizini",
+          "file": "resources/videos/fizik-videolarin-konulari-ayrilmis.md"
+        },
+        {
+          "kind": "note",
+          "title": "Ders bilgileri",
+          "file": "course-info.md"
+        }
+      ]
+    }
+  ],
+  "questions": "exams/questions.json",
+  "resources": [
+    {
+      "group": "Ders",
+      "title": "Ders bilgi formu",
+      "file": "resources/cse-112.pdf"
+    },
+    {
+      "group": "Ders slaytı",
+      "title": "Coulomb ve Gauss",
+      "file": "resources/slides/coulomb-gauss-law.pdf"
+    },
+    {
+      "group": "Kitap bölümü",
+      "title": "Coulomb kuvveti ve elektrik alanı",
+      "file": "resources/books/chapters/electric-charge-and-field.pdf"
+    },
+    {
+      "group": "Kitap bölümü",
+      "title": "Akı ve Gauss yasası",
+      "file": "resources/books/chapters/gauss-law.pdf"
+    },
+    {
+      "group": "Ders slaytı",
+      "title": "Potansiyel haritası ve enerji",
+      "file": "resources/slides/electric-potential.pdf"
+    },
+    {
+      "group": "Kitap bölümü",
+      "title": "Potansiyel haritası ve enerji",
+      "file": "resources/books/chapters/electric-potential.pdf"
+    },
+    {
+      "group": "Ders slaytı",
+      "title": "Kondansatörler ve dielektrikler",
+      "file": "resources/slides/capacitors.pdf"
+    },
+    {
+      "group": "Kitap bölümü",
+      "title": "Kondansatörler ve dielektrikler",
+      "file": "resources/books/chapters/capacitance-and-dielectrics.pdf"
+    },
+    {
+      "group": "Ders slaytı",
+      "title": "Ohm, Kirchhoff ve RC devreleri",
+      "file": "resources/slides/current-resistance-and-ohms-law.pdf"
+    },
+    {
+      "group": "Kitap bölümü",
+      "title": "Ohm, Kirchhoff ve RC devreleri",
+      "file": "resources/books/chapters/direct-current-circuits.pdf"
+    },
+    {
+      "group": "Ders slaytı",
+      "title": "Manyetik alanlar",
+      "file": "resources/slides/magnetic-fields.pdf"
+    },
+    {
+      "group": "Kitap bölümü",
+      "title": "Manyetik kuvvet ve alan kaynakları",
+      "file": "resources/books/chapters/sources-of-magnetic-field.pdf"
+    },
+    {
+      "group": "Kitap bölümü",
+      "title": "Faraday yasası ve Lenz yönü",
+      "file": "resources/books/chapters/electromagnetic-induction.pdf"
+    },
+    {
+      "group": "Kitap bölümü",
+      "title": "Bobin, rezonans ve elektromanyetik dalgalar",
+      "file": "resources/books/chapters/inductance.pdf"
+    },
+    {
+      "group": "Kitap bölümü",
+      "title": "Mercekler, girişim ve kırınım",
+      "file": "resources/books/chapters/optic-ch-33-34-35-36.pdf"
+    },
+    {
+      "group": "Ders slaytı",
+      "title": "Fizik II ders notları",
+      "file": "resources/slides/cse-ee-phys2-01.pdf"
+    }
+  ],
+  "assignments": [
+    {
+      "title": "2024 bahar · Potansiyel haritası",
+      "file": "assignments/homework/homework.pdf"
+    },
+    {
+      "title": "Lab 00 · Hata analizi ve grafik",
+      "file": "assignments/labs/lab00/foy.pdf"
+    },
+    {
+      "title": "Lab 01 · Laboratuvar kılavuzu",
+      "file": "assignments/labs/lab01/foy.pdf"
+    },
+    {
+      "title": "Lab 02 · Ohm yasası ve EMK",
+      "file": "assignments/labs/lab02/foy.pdf"
+    },
+    {
+      "title": "Lab 03 · Kirchhoff yasaları",
+      "file": "assignments/labs/lab03/foy.pdf"
+    },
+    {
+      "title": "Lab 04 · RC devreleri",
+      "file": "assignments/labs/lab04/foy.pdf"
+    }
+  ]
+}

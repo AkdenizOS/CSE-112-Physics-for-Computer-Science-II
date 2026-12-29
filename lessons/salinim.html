@@ -1,0 +1,39 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> · <a href="../resources/slides/magnetic-fields.pdf">Ders slaytı</a> · <a href="../resources/books/chapters/inductance.pdf">Kitap bölümü</a> · <a href="../resources/books/chapters/electromagnetic-waves-and-maxwell.pdf">Maxwell ve dalgalar</a>
+  <h1>Bobin, rezonans ve elektromanyetik dalgalar</h1>
+  <p class="lead">Yüklü kondansatörü ideal bir bobine bağla. Plakalar ilk kez boşaldığında devrenin enerjisi nerede?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="salinim-1" data-min="4">
+    <h2>Bobinin tepkisini izle</h2>
+    <div class="box box--intuition">
+      <strong class="box__label">Sezgi</strong>
+      <p>Özindüksiyon (self-induction) gerilimi $-L\,dI/dt$ olur. 31 Mayıs RL örneğinde seri direnç akımın son değerini belirler. 2 H ve 4 Ω için $\tau=L/R=0{,}5$ s sonunda akım son değerinin yaklaşık %63’üne ulaşır.</p>
+    </div>
+  </section>
+  <section class="lsec" id="salinim-2" data-min="4">
+    <h2>Enerjiyi takip et</h2>
+    <div class="box box--rule">
+      <strong class="box__label">Kural</strong>
+      <p>İdeal LC devresinde $Q^2/(2C)+LI^2/2$ sabittir. Yük sıfırdan geçerken akımın büyüklüğü en yüksektir. Seri RLC devresinde $\omega L=1/(\omega C)$ olduğunda reaktanslar birbirini götürür ve rezonans (resonance) oluşur.</p>
+    </div>
+    <div class="quiz" id="salinim-test-1">
+      <p class="quiz__q">İdeal LC devresinde yalnızca sığa dört katına çıkarsa frekans ne olur?</p>
+      <button class="quiz__opt" data-correct>Yarıya iner<span class="why">Karekök içindeki dört, paydayı iki katına çıkarır.</span></button>
+      <button class="quiz__opt">Dört katına çıkar<span class="why">Frekans sığanın kareköküyle ters orantılıdır.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="salinim-3" data-min="4">
+    <h2>Alanlardan dalgaya geç</h2>
+    <div class="box box--example">
+      <strong class="box__label">Örnek</strong>
+      <p>Maxwell’in Ampère yasasındaki değişen elektrik akısı terimi, kondansatör aralığında iletim akımı olmadan manyetik alanı açıklar. Boşluktaki düzlem dalgada elektrik ve manyetik alan birbirine ve yayılmaya diktir. 100 MHz için $\lambda=c/f=3$ m olur.</p>
+    </div>
+    <div class="box box--trap"><strong class="box__label">Dikkat</strong>$\omega_0=1/\sqrt{LC}$ açısal frekanstır. Hertz cinsinden frekans için $2\pi$ sayısına böl.</div>
+    <div class="quiz" id="salinim-test-2">
+      <p class="quiz__q">Boşluktaki elektromanyetik dalganın frekansı iki katına çıkarsa hızı ne olur?</p>
+      <button class="quiz__opt">İki katına çıkar<span class="why">Dalga boyu yarıya iner.</span></button>
+      <button class="quiz__opt" data-correct>Değişmez<span class="why">Boşlukta hız $c$ değerindedir.</span></button>
+    </div>
+  </section>
+</article>

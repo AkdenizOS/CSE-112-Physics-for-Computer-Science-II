@@ -1,0 +1,40 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> · <a href="../resources/slides/capacitors.pdf">Ders slaytı</a> · <a href="../resources/books/chapters/capacitance-and-dielectrics.pdf">Kitap bölümü</a>
+  <h1>Kondansatörler ve dielektrikler</h1>
+  <p class="lead">Yüklü bir kondansatörü pilden ayırıp plakalarını uzaklaştır. Enerji nereye gider?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="siga-1" data-min="4">
+    <h2>Sabit kalanı belirle</h2>
+    <div class="box box--intuition">
+      <strong class="box__label">Sezgi</strong>
+      <p>Sığa (capacitance) $C=Q/V$ ile tanımlanır. Kenar etkileri ihmal edildiğinde paralel plakalar için $C=\varepsilon A/d$. Pil ayrıldığında kaçak yoksa yük korunur.</p>
+    </div>
+  </section>
+  <section class="lsec" id="siga-2" data-min="4">
+    <h2>Enerji ifadesini seç</h2>
+    <div class="box box--rule">
+      <strong class="box__label">Kural</strong>
+      <p>$U=Q^2/(2C)=CV^2/2$. Yalıtılmış durumda aralığı iki katına çıkarınca sığa yarıya iner ve enerji iki katına çıkar. Ek enerji plakaları ayırırken yaptığın işten gelir.</p>
+    </div>
+    <div class="quiz" id="siga-test-1">
+      <p class="quiz__q">Özdeş iki kondansatör seri bağlanırsa eşdeğer sığa nedir?</p>
+      <button class="quiz__opt">$2C$<span class="why">Paralel bağlantıda sığalar toplanır.</span></button>
+      <button class="quiz__opt" data-correct>$C/2$<span class="why">Seri bağlantıda tersler toplanır.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="siga-3" data-min="4">
+    <h2>Bağlantıyı çöz</h2>
+    <div class="box box--example">
+      <strong class="box__label">Örnek</strong>
+      <p>10 µF’lık iki paralel eleman 20 µF eder. Bu gruba seri 10 µF eklersen $1/C_{eş}=1/20+1/10$ (µF cinsinden ters değerler). Sonuç 6,67 µF olur.</p>
+    </div>
+    <div class="box box--trap"><strong class="box__label">Dikkat</strong>Pil bağlıyken gerilim sabittir. Aralığı dielektrikle doldurunca sığa artar ve pil plakalara ek yük taşır.</div>
+    <div class="quiz" id="siga-test-2">
+      <p class="quiz__q">2 µF kondansatöre 3 V uygulanırsa yük büyüklüğü nedir?</p>
+      <button class="quiz__opt" data-correct>6 µC<span class="why">$Q=CV$ çarpımını kullan.</span></button>
+      <button class="quiz__opt">1,5 µC<span class="why">Gerilimi sığaya bölmek yük vermez.</span></button>
+    </div>
+    <div data-exam-ref="vize-10"></div>
+  </section>
+</article>

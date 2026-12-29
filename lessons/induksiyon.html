@@ -1,0 +1,40 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> · <a href="../resources/slides/magnetic-fields.pdf">Ders slaytı</a> · <a href="../resources/books/chapters/electromagnetic-induction.pdf">Kitap bölümü</a>
+  <h1>Faraday yasası ve Lenz yönü</h1>
+  <p class="lead">Bir halka düzgün manyetik alan içinde sağa kayıyor. Tamamı içerideyken ve sınırı geçerken voltmetre aynı değeri mi gösterir?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="induksiyon-1" data-min="4">
+    <h2>Alanla örtüşmeyi izle</h2>
+    <div class="box box--intuition">
+      <strong class="box__label">Sezgi</strong>
+      <p>Manyetik akı (magnetic flux) düzgün alan için $\Phi_B=BA\cos\theta$. Burada $A$ halka içinde alanla örtüşen yüzey, açı ise alanla yüzey normali arasındadır. Halka bütünüyle içeride ötelenirken akı sabittir.</p>
+    </div>
+  </section>
+  <section class="lsec" id="induksiyon-2" data-min="4">
+    <h2>Değişimin işaretini bul</h2>
+    <div class="box box--rule">
+      <strong class="box__label">Kural</strong>
+      <p>Faraday yasası $\mathcal E=-N\,d\Phi_B/dt$. Sayfa içine doğru akı azalırsa Lenz yasasına göre indüklenen akım içeri doğru alan üretir. Okuyucuya göre bu akım saat yönündedir.</p>
+    </div>
+    <div class="quiz" id="induksiyon-test-1">
+      <p class="quiz__q">Tek sarımda akı 0,2 saniyede 0,6 Wb azalırsa EMK büyüklüğü nedir?</p>
+      <button class="quiz__opt">0,12 V<span class="why">Akı değişimini süreye bölmelisin.</span></button>
+      <button class="quiz__opt" data-correct>3 V<span class="why">$0{,}6/0{,}2=3$ olur.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="induksiyon-3" data-min="4">
+    <h2>Kayar çubuğu hesapla</h2>
+    <div class="box box--example">
+      <strong class="box__label">Örnek</strong>
+      <p>22 Mayıs örneğindeki gibi dik bir çubuk raylarda kayarken saniyede taranan alan $\ell v$ olur. $B=0{,}2$ T, $\ell=0{,}5$ m ve $v=4$ m/s için gerilim büyüklüğü 0,4 V’tur.</p>
+    </div>
+    <div class="box box--trap"><strong class="box__label">Dikkat</strong>Eksi işareti akıdaki değişime karşı koymayı anlatır. Dış alan zayıflıyorsa indüklenen alan dış alanla aynı yönde olabilir.</div>
+    <div class="quiz" id="induksiyon-test-2">
+      <p class="quiz__q">Halka düzgün ve sabit alanda bütünüyle içeride dönmeden öteleniyor. Net EMK nedir?</p>
+      <button class="quiz__opt" data-correct>0 V<span class="why">Akı değişmez.</span></button>
+      <button class="quiz__opt">Hızla orantılı ve sıfırdan farklı<span class="why">Karşılıklı kenarların katkıları birbirini götürür.</span></button>
+    </div>
+    <div data-exam-ref="final-18"></div>
+  </section>
+</article>
